@@ -1,0 +1,52 @@
+```{r}
+source("r/01_cleaning.R")
+library(dplyr)
+
+anxiety_levels = c("Low", "Moderate", "High")
+
+anxiety_data = mobile |>
+  transmute(
+    # trait is the main outcome
+    anxiety = ordered(stai_Result_Level_Trait_Anxiety, levels = anxiety_levels),
+    # state is kept as a robustness check
+    state_anxiety = ordered(stai_Result_Level_State_Anxiety, levels = anxiety_levels),
+    tmd_10 = tmd_sum / 10,
+    Age,
+    Sex = factor(
+      Sex,
+      levels = c(1, 2),
+      labels = c("Male", "Female")
+    )
+  )
+
+table(anxiety_data$anxiety, useNA="ifany")
+colSums(is.na(anxiety_data))
+```
+
+```{r}
+adjusted = ordinal::clm(
+  anxiety ~ tmd_10 + Age + Sex,
+  data = anxiety_data,
+  link = "logit",
+  na.action = na.fail
+)
+
+without_tmd = update(adjusted, . ~ . - tmd_10)
+non_proportional = update(
+  adjusted,
+  nominal = ~ tmd_10 + Age + Sex
+)
+```
+
+```{r}
+summary(adjusted)
+ordinal::nominal_test(adjusted)
+anova(without_tmd, adjusted)
+anova(non_proportional, adjusted)
+```
+
+```{r}
+# same model on state anxiety
+state_adjusted = update(adjusted, state_anxiety ~ .)
+summary(state_adjusted)
+```

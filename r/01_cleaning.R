@@ -64,6 +64,34 @@ stopifnot(
     !anyDuplicated(names(mobile))
 )
 
+
+# ==== anxiety analysis-specific cleaning ====
+
+# STAI "calm" questions must be flipped so that a higher number always means more anxious
+state_calm = paste0("stai_item_", c(1, 2, 5, 8, 10, 11, 15, 16, 19, 20))
+trait_calm = paste0("stai_item_", c(21, 23, 26, 27, 30, 33, 34, 36, 39))
+
+mobile = mobile |>
+    mutate(
+        across(all_of(c(state_calm, trait_calm)), \(x) 5 - x),
+        tmd_sum = rowSums(pick(num_range("tmd_Q", 1:22))),  # row 164 stored 3, should be 64
+        stai_SUM_State_Anxiety = rowSums(pick(num_range("stai_item_", 1:20))),
+        stai_SUM_Trait_Anxiety = rowSums(pick(num_range("stai_item_", 21:40))),
+        stai_Result_Level_State_Anxiety = as.character(cut(
+            stai_SUM_State_Anxiety,
+            breaks = c(-Inf, 37, 44, Inf),
+            labels = c("Low", "Moderate", "High")
+        )),
+        # raw trait level was built from the broken sums so redo it
+        stai_Result_Level_Trait_Anxiety = as.character(cut(
+            stai_SUM_Trait_Anxiety,
+            breaks = c(-Inf, 37, 44, Inf),
+            labels = c("Low", "Moderate", "High")
+        ))
+    )
+
+# ============================================
+
 categorical_vars = c(
     setdiff(names(socio), c("Code", "Semester", "Age")),
     names(scales$nordic)[-1]

@@ -1,15 +1,64 @@
-manifest_fingerprint = "sha256:3f628e1823a7c3105d1a498a2b3e22097788e9e49ab75ec9a23b25714acfbbc8"
+manifest_fingerprint = "sha256:664bbc6959c2df7593c79bc9a7348e791803ad1b1a24bd9a037d4b695ae7f8f4"
 
 [r]
 version = "4.6.2"
 
 [[package]]
 name = "DBI"
-version = "1.3.0"
+version = "1.4.0"
 source = "cran"
-raw_version = "1.3.0"
-url = "https://cran.r-project.org/src/contrib/DBI_1.3.0.tar.gz"
-checksum = "md5:ce5e3153cc7395a2aac452db1099d003"
+raw_version = "1.4.0"
+url = "https://cran.r-project.org/src/contrib/DBI_1.4.0.tar.gz"
+checksum = "md5:ef3752140770dafc063a8fbd35ee18f8"
+
+[[package]]
+name = "Deriv"
+version = "4.3.6"
+source = "cran"
+raw_version = "4.3.6"
+url = "https://cran.r-project.org/src/contrib/Deriv_4.3.6.tar.gz"
+checksum = "md5:4d4387a4a89e9a938d663ff305042a59"
+requires = [
+    "Rcpp",
+    "Rcpp",
+]
+
+[[package]]
+name = "Formula"
+version = "1.2.6"
+source = "cran"
+raw_version = "1.2-6"
+url = "https://cran.r-project.org/src/contrib/Formula_1.2-6.tar.gz"
+checksum = "md5:230a93c95eaabdfc7a2e958efbbe25db"
+
+[[package]]
+name = "MASS"
+version = "7.3.66"
+source = "cran"
+raw_version = "7.3-66"
+url = "https://cran.r-project.org/src/contrib/MASS_7.3-66.tar.gz"
+checksum = "md5:272648f9e6c9f1855417b099ea03ee46"
+
+[[package]]
+name = "Matrix"
+version = "1.7.7"
+source = "cran"
+raw_version = "1.7-7"
+url = "https://cran.r-project.org/src/contrib/Matrix_1.7-7.tar.gz"
+checksum = "md5:b68de50e0bc96c1df99cdb412f92f0c5"
+requires = ["lattice"]
+
+[[package]]
+name = "MatrixModels"
+version = "0.5.4"
+source = "cran"
+raw_version = "0.5-4"
+url = "https://cran.r-project.org/src/contrib/MatrixModels_0.5-4.tar.gz"
+checksum = "md5:b87060f8af9cd5a82e56c4d14c7624fe"
+requires = [
+    "Matrix",
+    "Matrix",
+]
 
 [[package]]
 name = "R6"
@@ -28,12 +77,69 @@ url = "https://cran.r-project.org/src/contrib/RColorBrewer_1.1-3.tar.gz"
 checksum = "md5:9b687595bbe02a7e43fc195ba33f065c"
 
 [[package]]
-name = "S7"
-version = "0.2.2"
+name = "Rcpp"
+version = "1.1.2"
 source = "cran"
-raw_version = "0.2.2"
-url = "https://cran.r-project.org/src/contrib/S7_0.2.2.tar.gz"
-checksum = "md5:6a40d3eae470be0f06a03737b9391269"
+raw_version = "1.1.2"
+url = "https://cran.r-project.org/src/contrib/Rcpp_1.1.2.tar.gz"
+checksum = "md5:353d35176db9c570705a0a324c06fdca"
+
+[[package]]
+name = "RcppArmadillo"
+version = "15.8.0-4.1"
+source = "cran"
+raw_version = "15.8.0-1"
+url = "https://cran.r-project.org/src/contrib/RcppArmadillo_15.8.0-1.tar.gz"
+checksum = "md5:adbd9d64fc6f9b5a423fa82738d2d442"
+requires = [
+    "Rcpp",
+    "Rcpp",
+]
+
+[[package]]
+name = "RcppEigen"
+version = "0.5.0-4.1.1"
+source = "cran"
+raw_version = "0.5.0.1-1"
+url = "https://cran.r-project.org/src/contrib/RcppEigen_0.5.0.1-1.tar.gz"
+checksum = "md5:b8703b29eb7aae0473c1dc14733433d2"
+requires = [
+    "Rcpp",
+    "Rcpp",
+]
+
+[[package]]
+name = "Rdpack"
+version = "2.6.6"
+source = "cran"
+raw_version = "2.6.6"
+url = "https://cran.r-project.org/src/contrib/Rdpack_2.6.6.tar.gz"
+checksum = "md5:3259eb847df896eff1d6f9aed7cf7497"
+requires = ["rbibutils"]
+
+[[package]]
+name = "S7"
+version = "1.0.1"
+source = "cran"
+raw_version = "1.0.1"
+url = "https://cran.r-project.org/src/contrib/S7_1.0.1.tar.gz"
+checksum = "md5:1030630e277f50edf0879dd9f052ab11"
+
+[[package]]
+name = "SparseM"
+version = "1.84.2"
+source = "cran"
+raw_version = "1.84-2"
+url = "https://cran.r-project.org/src/contrib/SparseM_1.84-2.tar.gz"
+checksum = "md5:60d64c3f007a57f293abf261e3e6aa58"
+
+[[package]]
+name = "abind"
+version = "1.4.8"
+source = "cran"
+raw_version = "1.4-8"
+url = "https://cran.r-project.org/src/contrib/abind_1.4-8.tar.gz"
+checksum = "md5:7a440111cd1e24356d558ac55a65dc98"
 
 [[package]]
 name = "askpass"
@@ -88,6 +194,14 @@ requires = [
     "rlang",
     "vctrs",
 ]
+
+[[package]]
+name = "boot"
+version = "1.3.32"
+source = "cran"
+raw_version = "1.3-32"
+url = "https://cran.r-project.org/src/contrib/boot_1.3-32.tar.gz"
+checksum = "md5:c883de096f9a6b3afbf461337092a1f3"
 
 [[package]]
 name = "broom"
@@ -157,6 +271,35 @@ requires = [
 ]
 
 [[package]]
+name = "car"
+version = "3.1.5"
+source = "cran"
+raw_version = "3.1-5"
+url = "https://cran.r-project.org/src/contrib/car_3.1-5.tar.gz"
+checksum = "md5:bcc349a3c28cc57f431bcdcec31df241"
+requires = [
+    "carData",
+    "abind",
+    "Formula",
+    "MASS",
+    "mgcv",
+    "nnet",
+    "pbkrtest",
+    "quantreg",
+    "lme4",
+    "nlme",
+    "scales",
+]
+
+[[package]]
+name = "carData"
+version = "3.0.6"
+source = "cran"
+raw_version = "3.0-6"
+url = "https://cran.r-project.org/src/contrib/carData_3.0-6.tar.gz"
+checksum = "md5:041bf0f955637b1b1b6a44bde20605b5"
+
+[[package]]
 name = "cellranger"
 version = "1.1.0"
 source = "cran"
@@ -185,16 +328,50 @@ url = "https://cran.r-project.org/src/contrib/clipr_0.8.1.tar.gz"
 checksum = "md5:e3618a0611ca2dfbc6475975a163ab6a"
 
 [[package]]
-name = "conflicted"
-version = "1.2.0"
+name = "clubSandwich"
+version = "0.7.1"
 source = "cran"
-raw_version = "1.2.0"
-url = "https://cran.r-project.org/src/contrib/conflicted_1.2.0.tar.gz"
-checksum = "md5:22c2c1253ab5868c846cb19a481cc2e9"
+raw_version = "0.7.1"
+url = "https://cran.r-project.org/src/contrib/clubSandwich_0.7.1.tar.gz"
+checksum = "md5:8414fa47ca75f55aa8e6d0d5810df1b1"
+requires = [
+    "sandwich",
+    "lifecycle",
+]
+
+[[package]]
+name = "colorspace"
+version = "2.1.4"
+source = "cran"
+raw_version = "2.1-4"
+url = "https://cran.r-project.org/src/contrib/colorspace_2.1-4.tar.gz"
+checksum = "md5:2b2d367a454e47b574db3839fd550e36"
+
+[[package]]
+name = "conflicted"
+version = "1.2.1"
+source = "cran"
+raw_version = "1.2.1"
+url = "https://cran.r-project.org/src/contrib/conflicted_1.2.1.tar.gz"
+checksum = "md5:ed6e32f996c5b031fb68506c25d95986"
 requires = [
     "cli",
     "memoise",
     "rlang",
+]
+
+[[package]]
+name = "cowplot"
+version = "1.2.0"
+source = "cran"
+raw_version = "1.2.0"
+url = "https://cran.r-project.org/src/contrib/cowplot_1.2.0.tar.gz"
+checksum = "md5:78d3f716e640c993b3958dab2690bcb6"
+requires = [
+    "ggplot2",
+    "gtable",
+    "rlang",
+    "scales",
 ]
 
 [[package]]
@@ -215,11 +392,11 @@ checksum = "md5:bb290c70d23b2200006187ac7839116f"
 
 [[package]]
 name = "curl"
-version = "8.1.0"
+version = "8.3.0"
 source = "cran"
-raw_version = "8.1.0"
-url = "https://cran.r-project.org/src/contrib/curl_8.1.0.tar.gz"
-checksum = "md5:196b1c5e8adafec4b5bb9123864b52b4"
+raw_version = "8.3.0"
+url = "https://cran.r-project.org/src/contrib/curl_8.3.0.tar.gz"
+checksum = "md5:26a3a69d168fd2a3a3e78ac222c9e0b1"
 
 [[package]]
 name = "data.table"
@@ -262,6 +439,30 @@ source = "cran"
 raw_version = "0.6.39"
 url = "https://cran.r-project.org/src/contrib/digest_0.6.39.tar.gz"
 checksum = "md5:2b7268922b0f86dbc8064ff8e3a1ca1b"
+
+[[package]]
+name = "doBy"
+version = "4.7.2"
+source = "cran"
+raw_version = "4.7.2"
+url = "https://cran.r-project.org/src/contrib/doBy_4.7.2.tar.gz"
+checksum = "md5:24e2764844cfed461a0cd032f9de71ed"
+requires = [
+    "boot",
+    "broom",
+    "cowplot",
+    "Deriv",
+    "dplyr",
+    "forecast",
+    "ggplot2",
+    "MASS",
+    "Matrix",
+    "modelr",
+    "rlang",
+    "purrr",
+    "tibble",
+    "tidyr",
+]
 
 [[package]]
 name = "dplyr"
@@ -356,6 +557,38 @@ requires = [
 ]
 
 [[package]]
+name = "forecast"
+version = "9.1.0"
+source = "cran"
+raw_version = "9.1.0"
+url = "https://cran.r-project.org/src/contrib/forecast_9.1.0.tar.gz"
+checksum = "md5:5daefcb9149b8a4eadafd799976a44ba"
+requires = [
+    "colorspace",
+    "fracdiff",
+    "generics",
+    "ggplot2",
+    "lmtest",
+    "magrittr",
+    "nnet",
+    "Rcpp",
+    "timeDate",
+    "urca",
+    "withr",
+    "zoo",
+    "Rcpp",
+    "RcppArmadillo",
+]
+
+[[package]]
+name = "fracdiff"
+version = "1.5.4"
+source = "cran"
+raw_version = "1.5-4"
+url = "https://cran.r-project.org/src/contrib/fracdiff_1.5-4.tar.gz"
+checksum = "md5:963d73ba845fabf38a737b6929abecfd"
+
+[[package]]
 name = "fs"
 version = "2.1.0"
 source = "cran"
@@ -394,11 +627,11 @@ checksum = "md5:dda54b65216fe3c53571d2adaddc7461"
 
 [[package]]
 name = "ggplot2"
-version = "4.0.4"
+version = "4.0.5"
 source = "cran"
-raw_version = "4.0.4"
-url = "https://cran.r-project.org/src/contrib/ggplot2_4.0.4.tar.gz"
-checksum = "md5:311e2e3e31a41b99269a46575056c10f"
+raw_version = "4.0.5"
+url = "https://cran.r-project.org/src/contrib/ggplot2_4.0.5.tar.gz"
+checksum = "md5:ba96c12969c5e36ffbce18e08c0c4695"
 requires = [
     "cli",
     "gtable",
@@ -484,21 +717,22 @@ requires = [
 
 [[package]]
 name = "haven"
-version = "2.5.5"
+version = "2.6.0"
 source = "cran"
-raw_version = "2.5.5"
-url = "https://cran.r-project.org/src/contrib/haven_2.5.5.tar.gz"
-checksum = "md5:facac99e920be087ad5d1d65e5f74110"
+raw_version = "2.6.0"
+url = "https://cran.r-project.org/src/contrib/haven_2.6.0.tar.gz"
+checksum = "md5:d0a4558524744710c6ceb62bfa12c69c"
 requires = [
     "cli",
     "forcats",
     "hms",
     "lifecycle",
-    "readr",
     "rlang",
+    "S7",
     "tibble",
     "tidyselect",
     "vctrs",
+    "cli",
     "cpp11",
 ]
 
@@ -642,6 +876,14 @@ url = "https://cran.r-project.org/src/contrib/labeling_0.4.3.tar.gz"
 checksum = "md5:915e6c823c1d8243641ce97253389f14"
 
 [[package]]
+name = "lattice"
+version = "0.23.1"
+source = "cran"
+raw_version = "0.23-1"
+url = "https://cran.r-project.org/src/contrib/lattice_0.23-1.tar.gz"
+checksum = "md5:e449ab6441f74836e93869dd34cdf3ba"
+
+[[package]]
 name = "lifecycle"
 version = "1.0.5"
 source = "cran"
@@ -652,6 +894,52 @@ requires = [
     "cli",
     "rlang",
 ]
+
+[[package]]
+name = "lme4"
+version = "2.1.0"
+source = "cran"
+raw_version = "2.1-0"
+url = "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz"
+checksum = "md5:673b4943af202f4ea2fec10aa92732eb"
+requires = [
+    "Matrix",
+    "MASS",
+    "Rdpack",
+    "boot",
+    "lattice",
+    "minqa",
+    "nlme",
+    "nloptr",
+    "reformulas",
+    "Matrix",
+    "Rcpp",
+    "RcppEigen",
+]
+
+[[package]]
+name = "lmerTest"
+version = "3.2.1"
+source = "cran"
+raw_version = "3.2-1"
+url = "https://cran.r-project.org/src/contrib/lmerTest_3.2-1.tar.gz"
+checksum = "md5:8193110cbbc3475d615a3847e38171ca"
+requires = [
+    "lme4",
+    "numDeriv",
+    "MASS",
+    "ggplot2",
+    "reformulas",
+]
+
+[[package]]
+name = "lmtest"
+version = "0.9.40"
+source = "cran"
+raw_version = "0.9-40"
+url = "https://cran.r-project.org/src/contrib/lmtest_0.9-40.tar.gz"
+checksum = "md5:f3ae15407707b219b2bdc5c72405d21b"
+requires = ["zoo"]
 
 [[package]]
 name = "lubridate"
@@ -686,12 +974,36 @@ requires = [
 ]
 
 [[package]]
+name = "mgcv"
+version = "1.9.5"
+source = "cran"
+raw_version = "1.9-5"
+url = "https://cran.r-project.org/src/contrib/mgcv_1.9-5.tar.gz"
+checksum = "md5:5a88e8ede6eab594a0399a8329f580e9"
+requires = [
+    "nlme",
+    "Matrix",
+]
+
+[[package]]
 name = "mime"
 version = "0.13.0"
 source = "cran"
 raw_version = "0.13"
 url = "https://cran.r-project.org/src/contrib/mime_0.13.tar.gz"
 checksum = "md5:45c3868fb2f5a7f3817d54d1c75799f9"
+
+[[package]]
+name = "minqa"
+version = "1.2.8"
+source = "cran"
+raw_version = "1.2.8"
+url = "https://cran.r-project.org/src/contrib/minqa_1.2.8.tar.gz"
+checksum = "md5:220bfece6840be5600cce3cb24850cdf"
+requires = [
+    "Rcpp",
+    "Rcpp",
+]
 
 [[package]]
 name = "modelr"
@@ -712,13 +1024,61 @@ requires = [
 ]
 
 [[package]]
-name = "openssl"
-version = "2.6.0"
+name = "nlme"
+version = "3.1.173"
 source = "cran"
-raw_version = "2.6.0"
-url = "https://cran.r-project.org/src/contrib/openssl_2.6.0.tar.gz"
-checksum = "md5:4c90a780fe0e9d65448a28a06568dbd0"
+raw_version = "3.1-173"
+url = "https://cran.r-project.org/src/contrib/nlme_3.1-173.tar.gz"
+checksum = "md5:d5886eb7ebfade003ef6f37970af0775"
+requires = ["lattice"]
+
+[[package]]
+name = "nloptr"
+version = "2.2.1"
+source = "cran"
+raw_version = "2.2.1"
+url = "https://cran.r-project.org/src/contrib/nloptr_2.2.1.tar.gz"
+checksum = "md5:8c5a33535268e9ede837d070b86160eb"
+
+[[package]]
+name = "nnet"
+version = "7.3.21"
+source = "cran"
+raw_version = "7.3-21"
+url = "https://cran.r-project.org/src/contrib/nnet_7.3-21.tar.gz"
+checksum = "md5:63b195beb45883dd357387ee29164607"
+
+[[package]]
+name = "numDeriv"
+version = "2016.8.1-4.1"
+source = "cran"
+raw_version = "2016.8-1.1"
+url = "https://cran.r-project.org/src/contrib/numDeriv_2016.8-1.1.tar.gz"
+checksum = "md5:f894081f6d73822a362f156e849c9657"
+
+[[package]]
+name = "openssl"
+version = "3.0.0"
+source = "cran"
+raw_version = "3.0.0"
+url = "https://cran.r-project.org/src/contrib/openssl_3.0.0.tar.gz"
+checksum = "md5:e3c047131c310274ba5e439668a8b44b"
 requires = ["askpass"]
+
+[[package]]
+name = "ordinal"
+version = "2026.7.26"
+source = "cran"
+raw_version = "2026.7-26"
+url = "https://cran.r-project.org/src/contrib/ordinal_2026.7-26.tar.gz"
+checksum = "md5:b95dcea8420b2216166d0dcb71bbf107"
+requires = [
+    "ucminf",
+    "MASS",
+    "Matrix",
+    "numDeriv",
+    "nlme",
+]
 
 [[package]]
 name = "otel"
@@ -727,6 +1087,23 @@ source = "cran"
 raw_version = "0.3.0"
 url = "https://cran.r-project.org/src/contrib/otel_0.3.0.tar.gz"
 checksum = "md5:b9c41923305ec69ba71e80b63e86ec02"
+
+[[package]]
+name = "pbkrtest"
+version = "0.5.5"
+source = "cran"
+raw_version = "0.5.5"
+url = "https://cran.r-project.org/src/contrib/pbkrtest_0.5.5.tar.gz"
+checksum = "md5:8df1c5b2fdd2ddd3237f1a4c07bbb365"
+requires = [
+    "lme4",
+    "broom",
+    "dplyr",
+    "MASS",
+    "numDeriv",
+    "Matrix",
+    "doBy",
+]
 
 [[package]]
 name = "pillar"
@@ -762,11 +1139,11 @@ checksum = "md5:2e2db8105f214b80d3d4254b8aabb255"
 
 [[package]]
 name = "processx"
-version = "3.9.0"
+version = "3.10.0"
 source = "cran"
-raw_version = "3.9.0"
-url = "https://cran.r-project.org/src/contrib/processx_3.9.0.tar.gz"
-checksum = "md5:c4e0ed59285d195cdb03c66e3a9cb76d"
+raw_version = "3.10.0"
+url = "https://cran.r-project.org/src/contrib/processx_3.10.0.tar.gz"
+checksum = "md5:787f91ac0ed47ea60bba66d8b548b2d4"
 requires = [
     "ps",
     "R6",
@@ -811,12 +1188,27 @@ requires = [
 ]
 
 [[package]]
-name = "ragg"
-version = "1.5.2"
+name = "quantreg"
+version = "6.1.0"
 source = "cran"
-raw_version = "1.5.2"
-url = "https://cran.r-project.org/src/contrib/ragg_1.5.2.tar.gz"
-checksum = "md5:3913bca155c1e59f2183657a08a30b63"
+raw_version = "6.1"
+url = "https://cran.r-project.org/src/contrib/quantreg_6.1.tar.gz"
+checksum = "md5:838f88ce6e3c7ecfb9e2488b2c498495"
+requires = [
+    "SparseM",
+    "Matrix",
+    "MatrixModels",
+    "survival",
+    "MASS",
+]
+
+[[package]]
+name = "ragg"
+version = "1.6.0"
+source = "cran"
+raw_version = "1.6.0"
+url = "https://cran.r-project.org/src/contrib/ragg_1.6.0.tar.gz"
+checksum = "md5:0437c0af2b72c46b29185275bb302903"
 requires = [
     "systemfonts",
     "textshaping",
@@ -831,6 +1223,14 @@ source = "cran"
 raw_version = "0.3.4"
 url = "https://cran.r-project.org/src/contrib/rappdirs_0.3.4.tar.gz"
 checksum = "md5:a990a3ddcfa9eb422cd406f78084fbd8"
+
+[[package]]
+name = "rbibutils"
+version = "2.4.1"
+source = "cran"
+raw_version = "2.4.1"
+url = "https://cran.r-project.org/src/contrib/rbibutils_2.4.1.tar.gz"
+checksum = "md5:dad8207e52a80a5a4a11b22339aae112"
 
 [[package]]
 name = "readr"
@@ -869,6 +1269,18 @@ requires = [
     "tibble",
     "cpp11",
     "progress",
+]
+
+[[package]]
+name = "reformulas"
+version = "0.4.4"
+source = "cran"
+raw_version = "0.4.4"
+url = "https://cran.r-project.org/src/contrib/reformulas_0.4.4.tar.gz"
+checksum = "md5:280fedda4433e3ec798cb36103f75b92"
+requires = [
+    "Matrix",
+    "Rdpack",
 ]
 
 [[package]]
@@ -965,18 +1377,27 @@ requires = [
 ]
 
 [[package]]
-name = "sass"
-version = "0.4.10"
+name = "sandwich"
+version = "3.1.3"
 source = "cran"
-raw_version = "0.4.10"
-url = "https://cran.r-project.org/src/contrib/sass_0.4.10.tar.gz"
-checksum = "md5:16054a7117a81ba75893fec17da62209"
+raw_version = "3.1-3"
+url = "https://cran.r-project.org/src/contrib/sandwich_3.1-3.tar.gz"
+checksum = "md5:f66564422dfbed1b7fe2c38ac2e49dd8"
+requires = ["zoo"]
+
+[[package]]
+name = "sass"
+version = "0.5.0"
+source = "cran"
+raw_version = "0.5.0"
+url = "https://cran.r-project.org/src/contrib/sass_0.5.0.tar.gz"
+checksum = "md5:fdc11cc1b8f6cffd1ceef6b4d96b529c"
 requires = [
     "fs",
-    "rlang",
     "htmltools",
     "R6",
     "rappdirs",
+    "rlang",
 ]
 
 [[package]]
@@ -1000,11 +1421,11 @@ requires = [
 
 [[package]]
 name = "selectr"
-version = "0.8.0"
+version = "0.8.1"
 source = "cran"
-raw_version = "0.8-0"
-url = "https://cran.r-project.org/src/contrib/selectr_0.8-0.tar.gz"
-checksum = "md5:06a8ec7b306aec30a99f3654c60d5f59"
+raw_version = "0.8-1"
+url = "https://cran.r-project.org/src/contrib/selectr_0.8-1.tar.gz"
+checksum = "md5:d4e524d1e049044512f1c0d7a08c78b0"
 
 [[package]]
 name = "snakecase"
@@ -1044,6 +1465,15 @@ requires = [
 ]
 
 [[package]]
+name = "survival"
+version = "3.8.13"
+source = "cran"
+raw_version = "3.8-13"
+url = "https://cran.r-project.org/src/contrib/survival_3.8-13.tar.gz"
+checksum = "md5:f6593695c00b6ee6f23190fff95691f2"
+requires = ["Matrix"]
+
+[[package]]
 name = "sys"
 version = "3.4.3"
 source = "cran"
@@ -1053,11 +1483,11 @@ checksum = "md5:ffb4244c6d4cacdd4ac8ef187699707c"
 
 [[package]]
 name = "systemfonts"
-version = "1.3.3"
+version = "1.3.6"
 source = "cran"
-raw_version = "1.3.3"
-url = "https://cran.r-project.org/src/contrib/systemfonts_1.3.3.tar.gz"
-checksum = "md5:db0e538d68e478ef0eaa970fe3f6411c"
+raw_version = "1.3.6"
+url = "https://cran.r-project.org/src/contrib/systemfonts_1.3.6.tar.gz"
+checksum = "md5:0112b0651590b48c6ee9b36fa05974f0"
 requires = [
     "base64enc",
     "jsonlite",
@@ -1067,11 +1497,11 @@ requires = [
 
 [[package]]
 name = "textshaping"
-version = "1.0.5"
+version = "1.1.0"
 source = "cran"
-raw_version = "1.0.5"
-url = "https://cran.r-project.org/src/contrib/textshaping_1.0.5.tar.gz"
-checksum = "md5:93771d8cfc50a7ed021df061ce71e07f"
+raw_version = "1.1.0"
+url = "https://cran.r-project.org/src/contrib/textshaping_1.1.0.tar.gz"
+checksum = "md5:5f79be037dcb57d6ce6fd6b88d6f5100"
 requires = [
     "lifecycle",
     "stringi",
@@ -1176,6 +1606,14 @@ requires = [
 ]
 
 [[package]]
+name = "timeDate"
+version = "4052.112.0"
+source = "cran"
+raw_version = "4052.112"
+url = "https://cran.r-project.org/src/contrib/timeDate_4052.112.tar.gz"
+checksum = "md5:354e0ef7bec83cc6d14d3106529043cc"
+
+[[package]]
 name = "timechange"
 version = "0.4.0"
 source = "cran"
@@ -1186,11 +1624,11 @@ requires = ["cpp11"]
 
 [[package]]
 name = "tinytex"
-version = "0.61.0"
+version = "0.62.0"
 source = "cran"
-raw_version = "0.61"
-url = "https://cran.r-project.org/src/contrib/tinytex_0.61.tar.gz"
-checksum = "md5:67e114649aa529e1631baed939110e97"
+raw_version = "0.62"
+url = "https://cran.r-project.org/src/contrib/tinytex_0.62.tar.gz"
+checksum = "md5:192393cbbb5f719b95177604840506cf"
 requires = ["xfun"]
 
 [[package]]
@@ -1201,6 +1639,23 @@ raw_version = "0.5.0"
 url = "https://cran.r-project.org/src/contrib/tzdb_0.5.0.tar.gz"
 checksum = "md5:a9f89aa8a851f7a2a13856e815c8bb1c"
 requires = ["cpp11"]
+
+[[package]]
+name = "ucminf"
+version = "1.2.3"
+source = "cran"
+raw_version = "1.2.3"
+url = "https://cran.r-project.org/src/contrib/ucminf_1.2.3.tar.gz"
+checksum = "md5:fd18b6d10604083577a31da32b5e13f5"
+
+[[package]]
+name = "urca"
+version = "1.3.4"
+source = "cran"
+raw_version = "1.3-4"
+url = "https://cran.r-project.org/src/contrib/urca_1.3-4.tar.gz"
+checksum = "md5:9bcc2ab304c406a66f494f34a02ed1d7"
+requires = ["nlme"]
 
 [[package]]
 name = "utf8"
@@ -1220,11 +1675,11 @@ checksum = "md5:37ebfbe8de2e1275d465cc2f569f1b50"
 
 [[package]]
 name = "vctrs"
-version = "0.7.3"
+version = "0.7.4"
 source = "cran"
-raw_version = "0.7.3"
-url = "https://cran.r-project.org/src/contrib/vctrs_0.7.3.tar.gz"
-checksum = "md5:d99218820f353c359ff59fd46b52ddb3"
+raw_version = "0.7.4"
+url = "https://cran.r-project.org/src/contrib/vctrs_0.7.4.tar.gz"
+checksum = "md5:46ffa8ef2a43509fb2dc8ec980384894"
 requires = [
     "cli",
     "glue",
@@ -1275,11 +1730,11 @@ checksum = "md5:121bf3699aadb9d1b47d648964b934f8"
 
 [[package]]
 name = "xfun"
-version = "0.62.0"
+version = "0.63.0"
 source = "cran"
-raw_version = "0.62"
-url = "https://cran.r-project.org/src/contrib/xfun_0.62.tar.gz"
-checksum = "md5:93bc01d797fcdf1e4014998e4c248bd7"
+raw_version = "0.63"
+url = "https://cran.r-project.org/src/contrib/xfun_0.63.tar.gz"
+checksum = "md5:7cd98bde947d959ebede747698411d85"
 
 [[package]]
 name = "xml2"
@@ -1300,3 +1755,12 @@ source = "cran"
 raw_version = "2.3.12"
 url = "https://cran.r-project.org/src/contrib/yaml_2.3.12.tar.gz"
 checksum = "md5:6beea9b09717960f6c79fcbc1e129c41"
+
+[[package]]
+name = "zoo"
+version = "1.9.1"
+source = "cran"
+raw_version = "1.9-1"
+url = "https://cran.r-project.org/src/contrib/zoo_1.9-1.tar.gz"
+checksum = "md5:d948b0cd582fea7c99faa2cdbe5cf305"
+requires = ["lattice"]
